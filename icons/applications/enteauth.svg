@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="100.5 118 784 784">
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <title>Ente Auth</title>
-  <desc>Ente Auth's shield and letter icon on a transparent background.</desc>
+  <desc>Ente Auth's shield and letter icon on a purple rounded square.</desc>
   <!--
     Vector trace of the default and light launcher PNGs distributed with Ente Auth 4.4.26.
     The letter's inner and outer contours were refitted with smooth cubic curves.
@@ -53,6 +53,26 @@
         "/>
     </clipPath>
   </defs>
+  <!-- Apple-style continuous corners: 832 px body, 216 px radius. -->
+  <path fill="#8F33D6"
+    d="M597.808 96.000
+       C692.886 96.000 740.424 96.000 791.597 112.181
+       C847.470 132.517 891.483 176.530 911.819 232.403
+       C928.000 283.576 928.000 331.114 928.000 426.192
+       L928.000 597.808
+       C928.000 692.886 928.000 740.424 911.819 791.597
+       C891.483 847.470 847.470 891.483 791.597 911.819
+       C740.424 928.000 692.886 928.000 597.808 928.000
+       L426.192 928.000
+       C331.114 928.000 283.576 928.000 232.403 911.819
+       C176.530 891.483 132.517 847.470 112.181 791.597
+       C96.000 740.424 96.000 692.886 96.000 597.808
+       L96.000 426.192
+       C96.000 331.114 96.000 283.576 112.181 232.403
+       C132.517 176.530 176.530 132.517 232.403 112.181
+       C283.576 96.000 331.114 96.000 426.192 96.000
+       Z"/>
+  <g transform="translate(96 96) scale(0.8125)">
   <path fill="#1C1C1C"
     d="
     M 165.76 213.715 C 163.671 215.2 162.811 217.054 162.129 219.437 C 161.561 221.423 161.826
@@ -167,5 +187,6 @@
       504 -1431 2444 -1631 3217 -332 203 343 247 535 263 1152 12 466 27 987 40 1405 16 522 29 972 45
       1630 8 344 19 744 25 890 48 1328 37 1484 -135 1838 -353 728 -1159 1154 -1920 1013z
       "/>
+  </g>
   </g>
 </svg>
