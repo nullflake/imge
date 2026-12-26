@@ -1,12 +1,53 @@
 Application icons
 
-WhatsApp
-whatsapp.svg is the unmodified green digital glyph from Meta's WhatsApp brand pack.
-Source: https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/
-Asset in brand pack: 01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_Green_RGB_2026.svg
+The logos belong to their owners. Unless noted otherwise, the files are
+unmodified copies.
+
+Apple Music
+apple-music.svg
+Source: https://commons.wikimedia.org/wiki/File:Apple_Music_icon.svg
+
+Ente Auth
+enteauth.svg is a vector trace of the launcher PNGs of Ente Auth 4.4.26,
+on a purple rounded square.
+Source: https://github.com/ente/ente/releases/tag/auth-v4.4.26
+
+Home Assistant
+home-assistant.svg
+Source: https://commons.wikimedia.org/wiki/File:New_Home_Assistant_logo.svg
+
+Proton Mail, Proton Pass, Proton VPN
+proton-mail.svg, proton-pass.svg and protonvpn.svg are the logomarks without
+background from Proton's media kit. In proton-mail.svg and protonvpn.svg only
+the notation of the SVG tags differs.
+Source: https://proton.me/media/kit
+
+Protontricks
+protontricks.svg
+Source: https://github.com/flathub/com.github.Matoking.protontricks
+Asset in source repository: icon_scalable.svg
+Protontricks is licensed under GPL-3.0, see LICENSES/GPL-3.0-only.txt.
 
 Swayimg
 Source: https://raw.githubusercontent.com/artemsen/swayimg/master/extra/icon_256.png
 Asset in upstream repository: extra/icon_256.png
-swayimg.svg embeds the original PNG and clips it to a rounded square
-with a 48 px radius on a 256 px canvas.
+swayimg.svg embeds the original PNG and clips it to a rounded square with
+Apple-style continuous corners: a 208 px body with a 54 px radius on a
+256 px canvas.
+
+VeraCrypt
+veracrypt-orig.svg is the unmodified icon. veracrypt.svg leaves out the white
+hexagon and crops the canvas to the letters.
+Source: https://github.com/veracrypt/VeraCrypt
+Asset in upstream repository: src/Resources/Icons/VeraCrypt.svg
+
+Vesktop
+vesktop.svg
+Source: https://github.com/Vencord/Vesktop
+Asset in upstream repository: build/icon.svg
+Vesktop is licensed under GPL-3.0, see LICENSES/GPL-3.0-only.txt.
+
+WhatsApp
+whatsapp.svg is the unmodified green digital glyph from Meta's WhatsApp brand pack.
+Source: https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/
+Asset in brand pack: 01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_Green_RGB_2026.svg
